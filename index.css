@@ -1,0 +1,254 @@
+body {
+    margin: 0;
+    width:100%;
+    font-family: "Smythe", system-ui;
+    font-weight: 200;
+}
+
+/* ==============================================
+                    Header
+================================================= */
+
+header,main{
+    width:600px;
+    margin:0 auto;
+    padding-right: 46px;
+}
+
+header{
+    background:url("images/headerBackground.jpg") ;
+    background-size: cover;
+    color:white;
+    padding:46px;
+    margin-bottom: 50px;
+}
+header h1{
+    font-weight: 200;
+}
+
+
+
+/* ==============================================
+                    main
+================================================= */
+
+
+main{
+    align-items: center;
+}
+
+
+/* ==============================================
+                    items section
+================================================= */
+
+
+.item{
+/* background-color:aquamarine; */
+margin: 50px 0 0 0;
+display:flex;
+align-items:center;
+justify-content: flex-start;
+padding-bottom: 50px;
+border-bottom: 1px solid #D2D2D2;
+}
+.item-icon{
+    font-size: 78px;
+}
+.item-desc{
+    font-weight: 200;
+    width:100%;
+    margin-left:10px;
+    position: relative;
+    
+}
+.item-desc h2,.item-desc p,.add{
+    margin:10px 0 0 0;
+    font-weight: 200;
+}
+.item-ingredients{
+    color:#8B8B8B;
+
+}
+.add{
+    font-family: "inter",sans-serif;
+    display: inline;
+    position: absolute;
+    top:0;
+    right:0;
+    /* margin:0 0 auto auto; */
+    background-color: white;
+    height:50px;
+    width:50px;
+    border:1px solid #8B8B8B;
+    border-radius: 50%;
+    font-size:32px;
+    padding:auto auto;
+}
+.add:hover{
+    background-color: #8B8B8B;
+    color:white;
+}
+
+
+
+/* ==============================================
+                    orderpad section
+================================================= */
+
+
+
+.order-pad{
+    text-align: center;
+}
+.order-list{
+    padding-bottom: 25px;
+    border-bottom: 2px solid black;
+}
+.confirm-order{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.confirm-order h2,.confirm-order p{
+    margin-top:10px;
+}
+.confirm-order h2{
+    font-weight: 200;
+}
+.selections{
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+}
+.selected-item a{
+    font-size:16px;
+    color:#BBBBBB;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+}
+.selected-item a:hover,
+.selected-item a:focus{
+    color:#8B8B8B;
+}
+.selected-item{
+    font-size: 28px;
+}
+.selected-price{
+    font-size:20px;
+}
+.order-button{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    color:white;
+    background-color: #16DB99;
+    width:100%;
+    padding:25px 0;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.order-button span{
+    text-decoration: none;
+    color: inherit;
+    display:inherit;
+}
+
+
+/* ==============================================
+                order confirm section
+================================================= */
+
+
+.confirmed-msg{
+    background-color: #ECFDF5;
+    text-align: center;
+    padding:20px 0;
+    width:100%;
+    margin-top:50px;
+    color:#065F46;
+    font-size: 32px;
+}
+
+
+
+/* ==============================================
+                    card details section
+================================================= */
+
+
+.card-details, form{
+    display: flex;
+    flex-direction: column;
+}
+
+.card-details {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 524px;
+    position: absolute;
+    align-self: center;
+    position:fixed;
+    background-color: white;
+    top:0;
+    left:0;
+    right: 0;
+    bottom: 0;
+    margin:auto;
+    text-align: center;
+    padding:25px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px grey;
+
+}
+.card-details h2{
+    margin-bottom: 50px;
+}
+.close-btn-div{
+    text-align: right;
+}
+#close-btn{
+    font-size: 20px;
+    background-color: inherit;
+    border:none;
+    color:#1c1c1c;
+    cursor: pointer;
+}
+#close-btn:hover,
+#close-btn:focus{
+    color:#c1c1c1;
+}
+input{
+    font-size: 20px;
+    padding:20px 15px;
+    margin:10px 15px;
+    border-radius: 10px;
+}
+.pay{
+    color:white;
+    font-size: 20px;
+    font-weight: bold;
+    padding:25px 0;
+    border-radius: 10px;
+    border-style: none;
+    background-color: #16DB99;
+}
+.pay:hover,
+.order-button:hover,
+.pay:focus,
+.order-button:focus{
+background-color:#065F46;
+}
+
+
+/* ==============================================
+            multiple element styling
+================================================= */
+
+
+
+.hide{
+    display: none;
+}
+.zeromargin{
+    margin:0;
+}
+
